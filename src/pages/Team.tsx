@@ -36,9 +36,16 @@ export function Team() {
       </div>
 
       {/* Left Sidebar (Teams & Analysts) */}
+      {/* Mobile Overlay */}
+      {showMobileMenu && (
+        <div 
+          className="fixed inset-0 bg-slate-900/50 z-[50] md:hidden backdrop-blur-sm transition-opacity"
+          onClick={() => setShowMobileMenu(false)}
+        />
+      )}
       <aside className={cn(
-        "bg-white border-r border-slate-200 flex-shrink-0 flex transition-transform duration-300 z-40",
-        "fixed md:static inset-0 h-full",
+        "bg-white border-r border-slate-200 flex-shrink-0 flex transition-transform duration-300 z-[60] md:z-40",
+        "fixed md:static inset-y-0 left-0 h-full",
         showMobileMenu ? "translate-x-0" : "-translate-x-full md:translate-x-0"
       )}>
         {/* Teams Col */}

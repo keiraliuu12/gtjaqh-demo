@@ -125,10 +125,18 @@ export function Dashboard() {
         <div className="w-8 md:w-48" /> {/* Spacer */}
       </header>
 
-      <div className="flex flex-1 overflow-hidden">
+      <div className="flex flex-1 overflow-hidden relative">
+        {/* Mobile Overlay */}
+        {showMobileSidebar && (
+          <div 
+            className="fixed inset-0 bg-slate-900/50 z-[50] md:hidden backdrop-blur-sm transition-opacity"
+            onClick={() => setShowMobileSidebar(false)}
+          />
+        )}
+        
         {/* Left Sidebar */}
         <aside className={cn(
-          "bg-white border-r border-slate-200 w-64 flex-shrink-0 flex flex-col transition-transform duration-300 z-40",
+          "bg-white border-r border-slate-200 w-64 flex-shrink-0 flex flex-col transition-transform duration-300 z-[60] md:z-40",
           "fixed md:static inset-y-0 left-0 h-full",
           showMobileSidebar ? "translate-x-0" : "-translate-x-full md:translate-x-0"
         )}>

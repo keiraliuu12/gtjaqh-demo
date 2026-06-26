@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Filter, X } from "lucide-react";
+import { Filter, X, FileText } from "lucide-react";
 import { cn } from "../utils";
 
 const SECTORS = ["黑色建材", "宏观金融", "绿色金融", "农林产品", "贵金属有色", "能源化工", "策略研究", "资产配置", "金融工程", "其他领域", "战略"];
@@ -34,7 +34,7 @@ export function Reports() {
 
       {/* Filter Sidebar */}
       <aside className={cn(
-        "bg-white/80 backdrop-blur-xl border-r border-slate-200 w-full md:w-80 flex-shrink-0 overflow-y-auto custom-scrollbar transition-transform duration-300 z-40",
+        "bg-white/95 backdrop-blur-xl border-r border-slate-200 w-full md:w-80 flex-shrink-0 overflow-y-auto custom-scrollbar transition-transform duration-300 z-[60] md:z-40",
         "fixed md:static inset-0 h-full",
         showMobileFilter ? "translate-x-0" : "-translate-x-full md:translate-x-0"
       )}>
