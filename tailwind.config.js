@@ -1,5 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 
+import plugin from 'tailwindcss/plugin';
+
 export default {
   darkMode: "class",
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
@@ -25,12 +27,16 @@ export default {
           800: '#9a3412',
           900: '#7c2d12',
           950: '#431407',
-          DEFAULT: '#ea580c', // Using brand-600 as default
+          DEFAULT: '#f97316', // Updated to Orange to match new design
         },
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
       },
     },
   },
-  plugins: [],
+  plugins: [
+    plugin(function({ addVariant }) {
+      addVariant('pc', '.pc-mode &');
+    })
+  ],
 };

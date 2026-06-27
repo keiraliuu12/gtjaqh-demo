@@ -1,6 +1,6 @@
 export function Profile() {
   return (
-    <div className="p-6 md:p-8 flex flex-col items-center justify-center min-h-[80vh]">
+    <div className="p-6 pc:p-8 flex flex-col items-center justify-center min-h-[80vh]">
       <div className="w-24 h-24 bg-slate-200 rounded-full mb-6 flex items-center justify-center">
         <span className="text-slate-400 text-4xl">👤</span>
       </div>
